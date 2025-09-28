@@ -1,0 +1,161 @@
+
+/*style for Index page*/
+
+
+  .background-color {
+    background-color: #becdb8; 
+    @media only screen and (max-width: 460px) {
+    
+      background-color: #ffffff; /* White */
+    }
+  }
+    
+    .Chimp{  /*style for Chimp page*/
+      background-color: rgba(193, 192, 190, 0.763);
+  
+  
+      @media only screen and (max-width: 460px) {
+      
+          background-color: white; /* White */
+        }
+    }
+
+
+    .background-color2 {
+      background-color: white;
+  
+  
+      @media only screen and (max-width: 460px) {
+      
+          background-color: white; /* White */
+        }
+    } 
+  
+    
+
+.chimp-description{
+  font-size: 20px; 
+  font-family: Arial, sans-serif;
+  font-weight: normal; 
+  color: #333; 
+  text-align: justify; 
+}
+
+
+/*style for Spider monkey page*/
+#Spider{
+  background-color: rgba(155, 237, 179, 0.763);
+
+
+  @media only screen and (max-width: 460px) {
+  
+      background-color: white; 
+    }
+}
+
+.text2{
+    margin-top: 20px;
+    font-size: 20px; 
+    font-family: Arial, sans-serif;
+    font-weight: normal; 
+    color: #333; 
+    text-align: justify; 
+  }
+
+    .jumba {
+      background-color: #bb9560;
+      padding: 2px;
+      margin-bottom: 0;
+    }
+    .image-container {
+      margin-bottom: 0px;
+    }
+    .image-container1 img {
+      width: 100%; 
+      height: 200%; 
+      border-radius: 10%;
+    }
+
+    .image-container img {
+      width: 100%; 
+      height: 200%; 
+      border-radius: 10%;
+    }
+  
+
+    /*style ..*/
+    .img {
+      max-width: 10%;
+      max-height:10%;
+      float: left;
+    }
+    
+    .text {
+      font-size: 20px;
+      padding-left: 20px;
+      padding-top: 20%;
+      float: left
+    }
+
+      /*style for report page*/
+    .border {
+      display: block; 
+      height: 1px; 
+      background-color: #000; 
+    }
+  
+    .box {
+      width: calc(33.33% - 20px); 
+      margin-right: 20px;
+      float: left; 
+      padding: 20px; 
+      box-sizing: border-box; 
+      background-color: #f0f0f0; 
+      @media only screen and (max-width: 460px) {
+          background-color: white;
+    }
+    }
+  
+   
+    .clearfix::after {
+      content: "";
+      display: table;
+      clear: both;
+    }
+  
+    body {
+      background-color: rgba(200, 207, 196, 0.763);
+  
+      @media only screen and (max-width: 460px) {
+      
+          background-color: white; /* White */
+        }
+    }
+  
+/*style for Evolution page*/
+    .background-color2 {
+       background-color: white;
+
+    @media only screen and (max-width: 460px) {
+  
+      background-color: white; /* White */
+    }
+} 
+    .timeline-item img {
+      margin-bottom: 100px;
+      margin-left: 20px;
+    }
+    
+  
+    .image-gallery .image img {
+      max-width: 100%;
+      height: auto;
+     
+    }
+
+    .image-gallery .image {
+      position: relative;
+      overflow: hidden;
+    }
+
+  
